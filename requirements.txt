@@ -1,0 +1,7 @@
+Flask
+pandas
+openpyxl
+google-generativeai
+firebase-admin
+python-dotenv
+Flask-Cors

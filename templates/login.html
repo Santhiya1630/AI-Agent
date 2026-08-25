@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - AI Agent</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="login-page-body">
+  <div class="container login-container">
+    <header>
+      <h1>🤖 AI Agent</h1>
+      <p class="subtitle" id="formTitle">Login to continue</p>
+    </header>
+
+    <div class="login-form">
+      <input type="email" id="emailInput" placeholder="Email">
+      <input type="password" id="passwordInput" placeholder="Password">
+      <button class="ask-btn full-width" onclick="handleLogin()">Login</button>
+      <button class="secondary-btn full-width" onclick="handleSignup()">Sign Up (New User)</button>
+      <p id="errorMsg" class="error-msg"></p>
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="/static/firebase-init.js"></script>
+  <script src="/static/login.js"></script>
+</body>
+</html>

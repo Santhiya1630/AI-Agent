@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Agent</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <button class="new-chat-btn" onclick="startNewChat()">+ New Chat</button>
+      <div id="sessionList" class="session-list"></div>
+      <div class="sidebar-footer">
+        <span id="userEmailDisplay">Loading...</span>
+        <button class="logout-btn" onclick="handleLogout()">Logout</button>
+      </div>
+    </aside>
+
+    <main class="chat-main">
+      <header>
+        <h1>🤖 AI Agent</h1>
+      </header>
+
+      <div id="chat-window"></div>
+
+      <div class="chat-input-section">
+        <label class="plus-btn" title="Upload file">
+          <input type="file" id="fileInput" accept=".csv,.xlsx,.xls,.json">
+          <span>+</span>
+        </label>
+        <input type="text" id="questionInput" placeholder="Type your question..." onkeypress="if(event.key === 'Enter') askQuestion()">
+        <button class="ask-btn" onclick="askQuestion()">Send</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="/static/firebase-init.js"></script>
+  <script src="/static/script.js"></script>
+</body>
+</html>
